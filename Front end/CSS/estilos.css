@@ -1,0 +1,212 @@
+/* estilos de la pagina */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+}
+
+/* encabezado */
+.encabezado {
+    background-color: #eeeeee;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.encabezado h1 span {
+    display: block;
+    font-size: 40px;
+}
+
+.subtitulo {
+    margin-top: 10px;
+}
+
+/* contenedor */
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* etiqueta */
+.etiqueta {
+    background-color: #cfe2ff;
+    color: #0b5ed7;
+    font-size: 14px;
+    padding: 4px 10px;
+    border-radius: 10px;
+    align-self: flex-start;
+}
+
+/* login */
+.login {
+    background-color: white;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.login .etiqueta {
+    display: block;
+    background-color: white;
+    color: black;
+    font-size: 24px;
+    padding: 0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.caja {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+}
+
+.caja:focus {
+    border-color: #0b5ed7;
+    outline: none;
+}
+
+.botones {
+    margin-top: 20px;
+}
+
+.botones button {
+    width: 100%;
+}
+
+/* botones */
+button {
+    background-color: #0b5ed7;
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    
+}
+
+
+
+/* mensajes */
+.mensaje {
+    display: none;
+    margin-top: 15px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.mensaje.exito {
+    display: block;
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.mensaje.error {
+    display: block;
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+/* catalogo */
+.oculto {
+    display: none;
+}
+
+.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.barra button {
+    background-color: white;
+    color: #0b5ed7;
+    border: 1px solid #0b5ed7;
+}
+
+.barra button:hover {
+    background-color: #0b5ed7;
+    color: white;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.producto {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    margin: 10px 0 5px 0;
+}
+
+.producto p {
+    margin: 0;
+    color: #555555;
+    font-size: 14px;
+}
+
+.producto img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-top: 10px;
+}
+
+.precio {
+    color: #0b5ed7;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.precio small {
+    font-size: 16px;
+}
+
+/* tablet */
+@media (max-width: 900px) {
+    .productos {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* celular */
+@media (max-width: 600px) {
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+    .barra {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de autos de lujo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,800;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>Catálogo de <span>Autos de Lujo</span></h1>
+        <p class="subtitulo">Nuestra colección exclusiva de autos</p>
+    </header>
+
+    <main class="contenedor">
+        <div id="mensaje" class="mensaje"></div>
+
+        <div id="contenido" class="oculto">
+            <div class="barra">
+                <p>Bienvenido(a), <span id="nombre"></span></p>
+                <button type="button" id="btnCerrar">Cerrar sesión</button>
+            </div>
+
+            <div id="productos" class="productos"></div>
+        </div>
+    </main>
+
+    <script src="../JS/catalogo.js"></script>
+</body>
+</html>
